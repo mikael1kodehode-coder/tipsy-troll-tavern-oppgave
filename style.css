@@ -1,0 +1,241 @@
+body {
+  background-image: url(./img/Tipsy\ Troll\ Tavern\ i\ skumringen.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: "Cinzel", serif;
+  margin: 0px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(204, 78, 19);
+  margin: auto;
+  width: 100%;
+  font-size: larger;
+  text-align: center;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(204, 78, 19);
+  margin: auto;
+  width: 75%;
+  font-size: larger;
+  border: 5px solid rgb(204, 78, 19);
+  border-radius: 10px 10px 0px 0px;
+  border-bottom: none;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+#header-title {
+  display: flex;
+  flex-direction: center;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  flex-direction: center;
+  align-items: center;
+  border: 5px solid rgb(204, 78, 19);
+  border-top: none;
+  border-radius: 0px 0px 10px 10px;
+  background-color: black;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: rgb(204, 78, 19);
+  margin: auto;
+  width: 75%;
+  text-decoration: none;
+}
+
+.header-nav {
+  display: flex;
+  flex-direction: center;
+  align-items: center;
+  color: rgb(204, 78, 19);
+  margin: auto;
+  margin-bottom: 10px;
+  width: 100%;
+  text-decoration: none;
+}
+
+a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: rgb(204, 78, 19);
+  text-decoration: none;
+  margin: auto;
+  width: 100%;
+  margin-left: 5%;
+  margin-right: 5%;
+  align-items: center;
+  /* border: 1px solid rgb(204, 78, 19);
+  border-radius: 5px; */
+}
+a:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(204, 78, 19);
+  margin: auto;
+  width: 75%;
+  font-size: larger;
+  text-align: center;
+}
+.section-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  width: 100%;
+}
+
+.info-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(204, 78, 19);
+  font-size: large;
+  margin: auto;
+  margin-top: 20px;
+  width: 100%;
+  border: 5px solid rgb(204, 78, 19);
+  border-radius: 10px;
+  background-color: black;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(204, 78, 19);
+  margin: auto;
+  margin-top: 20px;
+  width: 100%;
+  border: 5px solid rgb(204, 78, 19);
+  border-radius: 10px;
+  background-color: black;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+#kontakt-oss {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  margin-top: 20px;
+  width: 100%;
+}
+
+button {
+  border: 1px solid rgb(204, 78, 19);
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: rgb(204, 78, 19);
+  margin: 5px;
+}
+
+input {
+  border: 1px solid rgb(204, 78, 19);
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: rgb(204, 78, 19);
+  margin: 5px;
+  padding: 5px;
+  outline: none;
+}
+textarea {
+  border: 1px solid rgb(204, 78, 19);
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: rgb(204, 78, 19);
+  margin: 5px;
+  padding: 5px;
+  outline: none;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+li {
+  list-style: none;
+}
+
+p {
+  margin: auto;
+  width: 75%;
+}
+
+footer {
+  display: flex;
+  flex-direction: row;
+  color: rgb(204, 78, 19);
+  margin: auto;
+  margin-top: 20px;
+  width: 75%;
+  font-size: larger;
+}
+
+.footer-box {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  color: rgb(204, 78, 19);
+  margin: auto;
+  width: 100%;
+  font-size: medium;
+  border: 5px solid rgb(204, 78, 19);
+  border-radius: 10px;
+  background-color: black;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+#kontakt-tittel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  width: 100%;
+}
+
+#footer-copyright {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  margin: auto;
+  width: 100%;
+}
+
+#kontakt-info {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: end;
+  margin: auto;
+  width: 100%;
+}
+
+img {
+  height: 400px;
+  width: auto;
+}
